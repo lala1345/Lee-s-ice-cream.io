@@ -1,0 +1,48 @@
+body {
+ background-color: #fff5f7;
+ font-family: 'Trebuchet MS', Arial, sans-serif;
+ font-size: 16px;
+ color: #333333;
+ margin: 0;
+ padding: 25px 40px;
+}
+#title {
+ font-family: Georgia, serif;
+ font-size: 2.5rem;
+ color: #c93b63;
+ margin-top: 0;
+ margin-bottom: 12px;
+}
+h2 {
+ font-family: Georgia, serif;
+ font-size: 1.6rem;
+ color: #5c3a21;
+ margin-top: 24px;
+ margin-bottom: 10px;
+}
+p {
+ font-size: 1.05rem;
+ line-height: 1.5;
+ color: #444444;
+ margin-top: 0;
+ margin-bottom: 16px;
+}
+.container {
+ background-color: #ffffff;
+ border: 2px solid #f7b2c4;
+ border-radius: 12px;
+ padding: 20px 25px;
+ margin: 20px 0;
+ max-width: 480px;
+}
+img {
+ margin-right: 12px;
+ margin-bottom: 12px;
+ border-radius: 12px;
+ box-shadow: 0 4px 10px rgba(0, 0, 0, 0.12);
+}
+ul, ol {
+ padding-left: 24px;
+ margin-bottom: 16px;
+}
+has context menu
